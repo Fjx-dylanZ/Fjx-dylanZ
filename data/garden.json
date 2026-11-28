@@ -584,15 +584,33 @@
    "temperature_2m_min": -0.5,
    "weather_code": 3,
    "wind_speed_10m_max": 18.1
+  },
+  "2026-11-26": {
+   "precipitation_sum": 31.7,
+   "snowfall_sum": 0.0,
+   "sunshine_duration": 0.0,
+   "temperature_2m_max": 11.3,
+   "temperature_2m_min": 5.4,
+   "weather_code": 63,
+   "wind_speed_10m_max": 42.0
+  },
+  "2026-11-27": {
+   "precipitation_sum": 0.5,
+   "snowfall_sum": 0.0,
+   "sunshine_duration": 14797.09,
+   "temperature_2m_max": 13.9,
+   "temperature_2m_min": 5.1,
+   "weather_code": 51,
+   "wind_speed_10m_max": 26.8
   }
  },
  "now": {
-  "date": "2026-11-26",
+  "date": "2026-11-28",
   "is_day": 0,
-  "precipitation": 2.3,
-  "temperature_2m": 8.3,
-  "weather_code": 65,
-  "wind_speed_10m": 42.7
+  "precipitation": 0.0,
+  "temperature_2m": 7.3,
+  "weather_code": 0,
+  "wind_speed_10m": 16.8
  },
  "visits": [
   {
