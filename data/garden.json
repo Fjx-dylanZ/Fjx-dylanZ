@@ -629,15 +629,24 @@
    "temperature_2m_min": 4.7,
    "weather_code": 61,
    "wind_speed_10m_max": 30.9
+  },
+  "2026-12-01": {
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "sunshine_duration": 28805.53,
+   "temperature_2m_max": 10.1,
+   "temperature_2m_min": 3.2,
+   "weather_code": 3,
+   "wind_speed_10m_max": 15.1
   }
  },
  "now": {
-  "date": "2026-12-01",
-  "is_day": 0,
+  "date": "2026-12-02",
+  "is_day": 1,
   "precipitation": 0.0,
-  "temperature_2m": 3.8,
+  "temperature_2m": 4.9,
   "weather_code": 0,
-  "wind_speed_10m": 9.8
+  "wind_speed_10m": 6.9
  },
  "visits": [
   {
